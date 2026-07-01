@@ -22,10 +22,10 @@
     "expo-status-bar": "~56.0.4",
     "react": "19.2.3",
     "react-native": "0.85.3",
-    "react-native-gesture-handler": "~2.24.0",
+    "react-native-gesture-handler": "~2.31.1",
     "react-native-safe-area-context": "~5.4.0",
-    "react-native-screens": "~4.6.0",
-    "react-native-webview": "~13.13.5"
+    "react-native-screens": "4.25.2",
+    "react-native-webview": "13.16.1"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
