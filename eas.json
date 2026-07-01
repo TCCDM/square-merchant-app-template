@@ -39,9 +39,7 @@
   "submit": {
     "production": {
       "ios": {
-        "appleId": "thecheatcodeagency@gmail.com",
-        "ascAppId": "",
-        "appleTeamId": ""
+        "appleId": "thecheatcodeagency@gmail.com"
       }
     }
   }
